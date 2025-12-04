@@ -1,5 +1,6 @@
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import './App.css';
+import Header from './components/Header';
 import SignIn from './pages/SignIn';
 import Home from './pages/Home';
 import Popular from './pages/Popular';
@@ -12,6 +13,7 @@ console.log('API Key:', process.env.REACT_APP_TMDB_API_KEY);
 function App() {
   return (
     <BrowserRouter>
+      <Header />
       <Routes>
         <Route path="/signin" element={<SignIn />} />
         <Route path="/" element={<Home />} />
